@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Time Table</title>
+        <style>
+        body{
+            font-family:Arial,sans-serif;
+        }
+        table{
+            margin:20px auto;
+            width:80%;
+            border-collapse:collapse;
+        }
+        th,td{
+            border:1px,solid #ddd;
+            padding:20px;
+            text-align:center;
+        }
+        th{
+            background-color:#f4f4f4;
+            color:#333;
+        }
+        tr:nth-child(odd){
+            background: color #f9f9f9;;
+        }
+        tr:nth-child(even){
+            background-color:#e6f7ff;
+        }  
+        .highlight{
+          color:#456688;
+          font-weight:bold;
+        } 
+        .tfoot{
+          color:#d63384;
+          font-weight:bold;
+        } 
+        .lab-hour{
+            background-color:#ffcccc;
+        }
+        .elective-hour{
+            background-color:#ccffcc;
+        }   
+        </style>
+        </head>
+        <body>
+            <h1 Style="text-align:center;">Time table</h1>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Day/Time</th>
+                        <th>9:00-9:55</th>
+                        <th>9:55-10:50</th>
+                        <th>10:50-11:10</th>
+                        <th>11:10-12:05</th>
+                        <th>12:05-1:00</th>
+                        <th>1:00-2:00</th>
+                        <th>2:00-2:55</th>
+                        <th>2:55-3:50</th>
+                        <th>3:50-4:45</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>DAY-1</td>
+                        <td>CN</td>
+                         <td>TC</td>
+                         <td rowspan="6" class="heighlight">BREAK</td>
+                         <td class="lab-hour" colspan="2">SKILL LAB</td>
+                         <td rowspan="6" class="heighlight">LUNCH BREAK</td>
+                         <td class="lab-hour" colspan="2">MINI PROJECT</td>
+                         <td></td>
+                    </tr>
+                    <tr>
+                        <td>DAY-2</td>
+                        <td>CN</td>
+                        <td class="elective-hour">AI</td>
+                        <td>SEPM</td>
+                        <td>TC</td>
+                         <td>RMI+</td>
+                         <td></td>
+                         <td></td>
+                    </tr>  
+                        <tr>
+                        <td>DAY-3</td>
+                         <td class="lab-hour" colspan="2">MINI PROJECT</td>
+                        <td>TC</td>
+                        <td>CN</td>
+                       <td class="elective-hour">AI</td>
+                         <td>SEPM</td>
+                         <td></td>
+                    </tr>    
+                        <tr>
+                        <td>DAY-4</td>
+                          <td class="elective-hour">AI</td>
+                        <td>TC</td>
+                        <td>CN</td> 
+                         <td></td>
+                         <td></td> 
+                        <td></td>
+                         <td></td>
+                         </tr>
+
+                    <tr>
+                        <td>DAY-5</td>
+                         <td class="lab-hour" colspan="2">WEB LAB</td>
+                         <td>SEPM</td>
+                        <td>TC</td>
+                        <td>RMI</td>
+                       <td>WEB-THEOREY</td>
+                         <td class="lab-hour" colspan="2">PLACEMENTS</td>
+                    </tr>  
+                    <tr>
+                        <td>DAY-6</td>
+                        <td>RMI</td>
+                         <td>CN</td>
+                         <td class="lab-hour" colspan="2">CN LAB</td>
+                         <td>SEPM</td>
+                         <td></td>
+                    </tr>  
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                        <td colspan="10">END OF TIME TABLE</td>
+                        </tr>
+                    </tfoot>    
+                
+            </table>
+        </body>
+</html>
